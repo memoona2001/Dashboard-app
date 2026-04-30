@@ -1,0 +1,121 @@
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: #f5eff2;
+  color: #212020;
+}
+
+/* KEEP LAYOUT SAFE */
+.layout {
+  display: flex;
+  height: 100vh;
+}
+
+/* SIDEBAR (DO NOT MOVE ANYTHING) */
+.sidebar {
+  width: 220px;
+  background: linear-gradient(180deg, #f5d1d3, #f4abe8);
+  padding: 20px;
+  border-right: 1px solid #da89b8;
+}
+
+.sidebar h2 {
+  color: #765288;
+}
+
+.sidebar a {
+  display: block;
+  margin: 10px 0;
+  padding: 8px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #7b3eaa;
+}
+
+.sidebar a:hover {
+  background: rgba(140, 69, 115, 0.6);
+}
+
+/* MAIN AREA (DO NOT CHANGE STRUCTURE) */
+.main {
+  flex: 1;
+  padding: 25px;
+}
+
+/* CARDS */
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 14px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.05);
+}
+
+/* CHART BOX */
+.chart-box {
+  background: white;
+  padding: 15px;
+  border-radius: 14px;
+  margin-top: 20px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.05);
+}
+
+/* USER GRID */
+.user-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+/* USER CARD */
+.user-card {
+  background: white;
+  padding: 18px;
+  border-radius: 14px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.05);
+}
+
+/* LOGIN BOX */
+.login-box {
+  background: white;
+  padding: 20px;
+  width: 280px;
+  border-radius: 14px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.05);
+}
+
+/* INPUTS */
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 10px;
+  border: 1px solid #eeb4d1;
+}
+
+input:focus {
+  outline: none;
+  border-color: #bc93d4;
+}
+
+/* BUTTON */
+button {
+  background: linear-gradient(135deg, #a252d0, #ffafcc);
+  border: none;
+  padding: 10px;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* TOAST */
+.toast {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #e048c7;
+  color: #f6f4f7;
+  padding: 12px;
+  border-radius: 10px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
