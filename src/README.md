@@ -1,5 +1,9 @@
 DashBoard App (REACT)
 
+live demo: https://dashboard-app-ten-inky.vercel.app/
+
+
+
 Hva er dette?
 
 Dette er et interaktiv dashboard laget med React.
